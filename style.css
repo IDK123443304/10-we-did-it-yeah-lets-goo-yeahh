@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: whitesmoke;
+}
+
+a:hover{
+    color: red;
+    cursor: pointer;
+}
+
+ul li:not(:first-child){
+    color:tomato;
+}
+
+a::after{
+   content:"🚀🛰️🌌☄️"
+}
+
+li::before{
+    content:"🛰️"
+}
+p::first-letter{
+    font-size:200%;
+    color: aqua;
+}
+
